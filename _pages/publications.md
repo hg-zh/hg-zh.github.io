@@ -8,6 +8,8 @@ author_profile: true
 
 - Functional principal component analysis for distribution-valued processes. **Hang Zhou** and Hans-Georg Müller. *Journal of the Royal Statistical Society: Series B*, (2026). [\[journal\]](https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag144/9133699)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-jrssb-distribution-valued-fpca)
 
+- Multi-coverage guidance with conformal calibration for semi-supervised multimodal OOD detection. Yirong Xu, Xiao Luo and **Hang Zhou**. *Transactions on Machine Learning Research*, (2026). [\[journal\]](https://openreview.net/forum?id=fFeAfpTmAN)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-tmlr-multimodal-ood-detection)[\[code\]](https://github.com/yr-xu/MOUNT)
+
 - Association and independence test for random objects. **Hang Zhou** and Hans-Georg Müller. *Annals of Statistics*, (2026). [\[journal\]](https://projecteuclid.org/journals/annals-of-statistics/volume-54/issue-4/Association-and-independence-test-for-random-objects/10.1214/26-AOS2632.short)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-aos-independence-test)[\[code\]](https://github.com/hg-zh/IT)
 
 - Non-Euclidean data analysis with metric statistics.   Wookyeong Song, **Hang Zhou**, Yidong Zhou and Hans-Georg Müller. *Harvard Data Science Review*, (2026). [\[journal\]](https://hdsr.mitpress.mit.edu/pub/fi0cphkz/release/2)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-hdsr-metric-statistics)[\[code\]](https://github.com/wookyeongSong/HDSR_Metric_Statistics)
