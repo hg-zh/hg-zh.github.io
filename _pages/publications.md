@@ -38,19 +38,21 @@ author_profile: true
 
 ## Conference Papers
 
-- Quantifying centrality for complex data. **Hang Zhou**, Yidong Zhou and Hans-Georg Müller. In *The Fortieth Annual Conference on Neural Information Processing Systems*, (2026). [\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-neurips-centrality)
+- Quantifying centrality for complex data. **Hang Zhou**, Yidong Zhou and Hans-Georg Müller. In *The Fortieth Annual Conference on Neural Information Processing Systems*, (2026). [\[NeurIPS26\]](https://openreview.net/forum?id=jEjnEqI3Wg)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-neurips-centrality)
 
 - Deep neural network regression with functional covariates.   **Hang Zhou**,  Ju-Sheng Hong, Xiucai Ding and Jane-Ling Wang. In *The Forty-third International Conference on Machine Learning*, (2026). [\[ICML26\]](https://openreview.net/forum?id=ZL4hmM496P)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-icml-dnn-functional-covariates)
 
 - CB-CV: A cluster-based cross-validation benchmark for multimodal video out-of-distribution detection.  Ji Zhang, Xiao Luo and **Hang Zhou**.   In *Proceedings of the 2026 International Conference on Multimedia Retrieval*, (2026). [\[ICMR26\]](https://dl.acm.org/doi/full/10.1145/3805622.3810581)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-icmr-cbcv)
 
+- Hierarchical encoding tree with modality mixup for cross-modal hashing. Zhiping Xiao, Junyu Luo, **Hang Zhou**, Yusheng Zhao, Xiao Luo, Pengyun Wang, Wei Ju, Siyu Heng, Ming Zhang. In *The Fourteenth International Conference on Learning Representations*, (2026). [\[ICLR26\]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd8bc4942f4d080335c6c158d0778cb7-Abstract-Conference.html)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2026-iclr-cross-modal-hashing)
+
 - CODE: Towards Partial Label Graph Learning via Coupled Dual Separation.  Yiyang Gu, Taian Guo, **Hang Zhou**, Zihao Chen, Zhiping Xiao, Yifang Qin, Xiao Luo, Wei Ju, Yifan Wang, Ming Zhang. In *Proceedings of the 33rd ACM International Conference on Multimedia*, (2025). [\[ACMMM\]](https://dl.acm.org/doi/10.1145/3746027.3755812)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2025-acmmm-code)
 
 - Future Matters for Present: Towards Effective Physical Simulation over Meshes  Xiao Luo, Junyu Luo, Huiyu Jiang, **Hang Zhou**, Zhiping Xiao, Wei Ju, Carl Yang, Ming Zhang, Yizhou Sun. In *ACM Conference on Knowledge Discovery and Data Mining*, (2025). [\[KDD25\]](https://dl.acm.org/doi/10.1145/3690624.3709340)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2025-kdd-future-matters)
 
-- PGODE: Towards high-quality system dynamics modeling.  Xiao Luo, Yiyang Gu, Huiyu Jiang, **Hang Zhou**, Jinsheng Huang, Wei Ju, Zhiping Xiao, Ming Zhang, and Yizhou Sun. In *The Forty-first International Conference on Machine Learning*, (2024). [\[ICML24\]](https://openreview.net/forum?id=jrE7geZekq)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2024-icml-pgode)
-
 - EGODE: An Event-attended Graph ODE Framework for Modeling Rigid Dynamics.   Jingyang Yuan, Gongbo Sun, Zhiping Xiao, **Hang Zhou**, Xiao Luo, Junyu Luo, Yusheng Zhao, Wei Ju, Ming Zhang. In *The Thirty-eighth Annual Conference on Neural Information Processing Systems*, (2024). [\[NeurIPS24\]](https://openreview.net/forum?id=js5vZtyoIQ&noteId=a1yKzpeLXQ)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2024-neurips-egode)
+
+- PGODE: Towards high-quality system dynamics modeling.  Xiao Luo, Yiyang Gu, Huiyu Jiang, **Hang Zhou**, Jinsheng Huang, Wei Ju, Zhiping Xiao, Ming Zhang, and Yizhou Sun. In *The Forty-first International Conference on Machine Learning*, (2024). [\[ICML24\]](https://openreview.net/forum?id=jrE7geZekq)[\[BibTeX\]](https://hg-zh.github.io/files/bib/2024-icml-pgode)
 
 
 
