@@ -12,6 +12,9 @@ I am an Assistant Professor in [STOR](https://stor.unc.edu) and [SDIS](https://s
 
 ## News
 
+- **Dec 2026** — [Functional principal component analysis for distribution-valued processes](https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag144/9133699) is available online in the *Journal of the Royal Statistical Society: Series B*.
+- **Dec 2026** — Three papers are accepted at the *Journal of Machine Learning Research*.
+- **Dec 2026** — "Quantifying centrality for complex data" is presented as a poster at NeurIPS 2026.
 - **Aug 2026** — [Association and independence test for random objects](https://projecteuclid.org/journals/annals-of-statistics/volume-54/issue-4/Association-and-independence-test-for-random-objects/10.1214/26-AOS2632.short) (with Hans-Georg Müller) is published in the *Annals of Statistics*.
 - **Jul 2026** — [Non-Euclidean data analysis with metric statistics](https://hdsr.mitpress.mit.edu/pub/fi0cphkz/release/2) is published in the *Harvard Data Science Review*.
 - **May 2026** — [Deep neural network regression with functional covariates](https://openreview.net/forum?id=ZL4hmM496P) is accepted at ICML 2026.
